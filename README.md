@@ -18,9 +18,9 @@ Retell AI Voice Agent ile tarayıcı üzerinden sesli görüşme başlatan React
 
 ## Vercel’de yayınlama
 
-GitHub deposunu Vercel’e Vite projesi olarak bağlayın. **Settings → Environment Variables** bölümünde Production için `VITE_RETELL_PUBLIC_KEY` ve `VITE_RETELL_AGENT_ID` değerlerini ekleyin. Eski `VITE_RETELL_API_KEY` değişkenini kaldırın ve Retell Dashboard’dan daha önce yayımlanan gizli API anahtarını iptal edin.
+GitHub deposunu Vercel’e Vite projesi olarak bağlayın. Canlı sitenin Public Key ve Voice Agent ID değerleri `.env.production` dosyasında bulunur. Retell’de izinli alan adı `tech-ist-ai.vercel.app` olarak ayarlanmıştır. Başka bir ortamda farklı değerler kullanmak için Vercel **Settings → Environment Variables** bölümünde `VITE_RETELL_PUBLIC_KEY` ve `VITE_RETELL_AGENT_ID` değişkenlerini ayarlayıp yeni bir deployment başlatın. Preview dağıtımlarında görüşme yapacaksanız ilgili preview alan adını Public Key’de izinli alanlara alın.
 
-Ortam değişkenlerini kaydettikten sonra yeni bir deployment başlatın. Vite, bu değerleri derleme sırasında okur. Preview dağıtımlarında görüşme yapacaksanız o ortama da değişkenleri ekleyin ve ilgili preview alan adını Public Key’de izinli alanlara alın.
+Eski `VITE_RETELL_API_KEY` değişkenini Vercel ayarlarından kaldırın ve daha önce yayımlanan gizli API anahtarını Retell Dashboard’dan iptal edin.
 
 Üretim derlemesini yerelde doğrulamak için `npm run build` çalıştırın.
 
